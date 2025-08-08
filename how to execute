@@ -1,0 +1,10 @@
+first, make sure:
+you've run:
+uvicorn main:app --reload (in backend/)
+streamlit run app.py (in frontend/)
+both are running properly
+
+1.Dashboard
+purpose:view learner profile information
+Input:
+userID(text Input)
